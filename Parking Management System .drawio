@@ -1,0 +1,94 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="aZHP8g8yS9HUQs4af5Cz">
+    <mxGraphModel dx="786" dy="516" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Driver" vertex="1">
+          <mxGeometry height="40" width="190" x="40" y="37" as="geometry" />
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="System" vertex="1">
+          <mxGeometry height="40" width="190" x="530" y="37" as="geometry" />
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="TeKpVlqjwwCUSAz5BZV4-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="135" y="520" as="sourcePoint" />
+            <mxPoint x="430" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-5" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="624.5" y="520" as="sourcePoint" />
+            <mxPoint x="624.5" y="77" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="140" y="110" as="sourcePoint" />
+            <mxPoint x="620" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-7" connectable="0" parent="TeKpVlqjwwCUSAz5BZV4-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Checks for available slots" vertex="1">
+          <mxGeometry relative="1" x="0.05" y="-3" as="geometry">
+            <mxPoint x="-72" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="626" y="143" as="sourcePoint" />
+            <mxPoint x="136" y="143" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-9" connectable="0" parent="TeKpVlqjwwCUSAz5BZV4-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Displays available options" vertex="1">
+          <mxGeometry relative="1" x="0.0122" y="-5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="133" y="170" as="sourcePoint" />
+            <mxPoint x="623" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-11" connectable="0" parent="TeKpVlqjwwCUSAz5BZV4-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Selects a slot" vertex="1">
+          <mxGeometry relative="1" x="0.05" y="-3" as="geometry">
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="133" y="194" as="sourcePoint" />
+            <mxPoint x="623" y="194" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-13" connectable="0" parent="TeKpVlqjwwCUSAz5BZV4-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Confirms reservation" vertex="1">
+          <mxGeometry relative="1" x="0.05" y="-3" as="geometry">
+            <mxPoint x="-40" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620" y="232" as="sourcePoint" />
+            <mxPoint x="130" y="232" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-15" connectable="0" parent="TeKpVlqjwwCUSAz5BZV4-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Allocates the slot" vertex="1">
+          <mxGeometry relative="1" x="0.0122" y="-5" as="geometry">
+            <mxPoint y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeKpVlqjwwCUSAz5BZV4-17" connectable="0" parent="TeKpVlqjwwCUSAz5BZV4-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Confirms Booking" vertex="1">
+          <mxGeometry relative="1" x="0.0122" y="-5" as="geometry">
+            <mxPoint y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

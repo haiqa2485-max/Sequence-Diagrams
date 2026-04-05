@@ -1,0 +1,114 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="uvBmXcdgjgJZsqRZbYvX">
+    <mxGraphModel dx="827" dy="543" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="eRKp6WklVS1Sz9wIceRn-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="User" vertex="1">
+          <mxGeometry height="40" width="140" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eRKp6WklVS1Sz9wIceRn-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Driver" vertex="1">
+          <mxGeometry height="40" width="140" x="640" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eRKp6WklVS1Sz9wIceRn-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ride System" vertex="1">
+          <mxGeometry height="40" width="140" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eRKp6WklVS1Sz9wIceRn-4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="517" as="sourcePoint" />
+            <mxPoint x="77" y="77" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="403" y="520" as="sourcePoint" />
+            <mxPoint x="400" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="723" y="520" as="sourcePoint" />
+            <mxPoint x="720" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="120" as="sourcePoint" />
+            <mxPoint x="400" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-4" connectable="0" parent="MEmGvA691sWyZsB7OxlT-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Enter pickup &amp;amp; destination" vertex="1">
+          <mxGeometry relative="1" x="0.225" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="160" as="sourcePoint" />
+            <mxPoint x="80" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-6" connectable="0" parent="MEmGvA691sWyZsB7OxlT-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Shows &lt;font face=&quot;Calibri, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;drivers and fare estimate&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2312" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="240" as="sourcePoint" />
+            <mxPoint x="400" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-8" connectable="0" parent="MEmGvA691sWyZsB7OxlT-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="User Selects ride and confirms booking" vertex="1">
+          <mxGeometry relative="1" x="0.1688" y="-5" as="geometry">
+            <mxPoint x="-57" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="260" as="sourcePoint" />
+            <mxPoint x="720" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-10" connectable="0" parent="MEmGvA691sWyZsB7OxlT-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Assigns driver to user" vertex="1">
+          <mxGeometry relative="1" x="0.1688" y="-5" as="geometry">
+            <mxPoint x="-57" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-11" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="280" as="sourcePoint" />
+            <mxPoint x="80" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-12" connectable="0" parent="MEmGvA691sWyZsB7OxlT-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Notified of Booking confirmation" vertex="1">
+          <mxGeometry relative="1" x="-0.2312" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="280" as="sourcePoint" />
+            <mxPoint x="720" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-17" connectable="0" parent="MEmGvA691sWyZsB7OxlT-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Notified of booking" vertex="1">
+          <mxGeometry relative="1" x="-0.0125" y="-5" as="geometry">
+            <mxPoint x="-88" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="312" as="sourcePoint" />
+            <mxPoint x="80" y="312" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MEmGvA691sWyZsB7OxlT-19" connectable="0" parent="MEmGvA691sWyZsB7OxlT-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Tracks ride" vertex="1">
+          <mxGeometry relative="1" x="0.125" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

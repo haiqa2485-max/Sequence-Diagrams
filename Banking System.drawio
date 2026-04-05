@@ -1,0 +1,103 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram name="Page-1" id="XpMKs3R1X7mIkcZAt8t8">
+    <mxGraphModel dx="786" dy="516" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-5" edge="1" parent="1" source="oR_Xk8PFzwhnfIKldXpg-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="User" vertex="1">
+          <mxGeometry height="40" width="140" x="100" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-6" edge="1" parent="1" source="oR_Xk8PFzwhnfIKldXpg-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="495" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Banking System" vertex="1">
+          <mxGeometry height="40" width="140" x="425" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="120" as="sourcePoint" />
+            <mxPoint x="490" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-8" connectable="0" parent="oR_Xk8PFzwhnfIKldXpg-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Log in" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="-3" as="geometry">
+            <mxPoint x="-102" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="160" as="sourcePoint" />
+            <mxPoint x="490" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-10" connectable="0" parent="oR_Xk8PFzwhnfIKldXpg-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Select fund transfer" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="-3" as="geometry">
+            <mxPoint x="-102" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-11" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="200" as="sourcePoint" />
+            <mxPoint x="490" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-12" connectable="0" parent="oR_Xk8PFzwhnfIKldXpg-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Enters recipient details and amount" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="-3" as="geometry">
+            <mxPoint x="-102" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="240" as="sourcePoint" />
+            <mxPoint x="490" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-14" connectable="0" parent="oR_Xk8PFzwhnfIKldXpg-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Confirms transaction" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="-3" as="geometry">
+            <mxPoint x="-102" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="280" as="sourcePoint" />
+            <mxPoint x="170" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-16" connectable="0" parent="oR_Xk8PFzwhnfIKldXpg-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Verifies and processes transfer" vertex="1">
+          <mxGeometry relative="1" x="-0.225" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-17" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="320" as="sourcePoint" />
+            <mxPoint x="170" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-18" connectable="0" parent="oR_Xk8PFzwhnfIKldXpg-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Updates balance" vertex="1">
+          <mxGeometry relative="1" x="-0.225" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="360" as="sourcePoint" />
+            <mxPoint x="170" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oR_Xk8PFzwhnfIKldXpg-20" connectable="0" parent="oR_Xk8PFzwhnfIKldXpg-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;nbsp;Sends confirmation" vertex="1">
+          <mxGeometry relative="1" x="-0.225" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
